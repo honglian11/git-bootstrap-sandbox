@@ -1,0 +1,6 @@
+{
+  "synthetic": true,
+  "activityMonth": "2026-09",
+  "scenario": "commit_group",
+  "expectedFields": ["repository", "commit_count", "commit_history_link"]
+}
