@@ -1,0 +1,6 @@
+{
+  "synthetic": true,
+  "activityMonth": "2026-10",
+  "scenario": "activity_link",
+  "expectedFields": ["description", "destination", "activity_date"]
+}
